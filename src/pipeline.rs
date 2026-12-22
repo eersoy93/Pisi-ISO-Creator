@@ -656,7 +656,7 @@ const LIVE_MKINITCPIO_CONFIG: &str = "\
 MODULES=(vfat nls_cp437 nls_iso8859-1 nls_utf8 dm_mod)
 BINARIES=()
 FILES=()
-HOOKS=(base udev modconf block filesystems keyboard pisilive)
+HOOKS=(base udev microcode modconf block filesystems keyboard pisilive)
 COMPRESSION=\"gzip\"
 ";
 
