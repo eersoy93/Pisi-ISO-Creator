@@ -133,7 +133,7 @@ pub fn build_plan(project: &Project) -> Plan {
         steps.push(Step::run(
             format!("Create live user '{}'", project.live_user),
             chroot(&rootfs, "useradd")
-                .args(["-m", "-s", "/bin/bash", "-G", "wheel"])
+                .args(["-m", "-s", "/bin/bash", "-G", "wheel,video"])
                 .arg(&project.live_user),
         ));
         if project.live_password.is_empty() {
